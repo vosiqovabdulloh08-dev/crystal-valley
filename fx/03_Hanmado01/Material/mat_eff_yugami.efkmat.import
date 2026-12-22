@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://brxtvkewo83up"
+path="res://.godot/imported/mat_eff_yugami.efkmat-58b24f4d95b58ed4ca8626c1cd7e6cd5.res"
+
+[deps]
+
+source_file="res://fx/03_Hanmado01/Material/mat_eff_yugami.efkmat"
+dest_files=["res://.godot/imported/mat_eff_yugami.efkmat-58b24f4d95b58ed4ca8626c1cd7e6cd5.res"]
+
+[params]
+
+compress=true

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://ddhgjspjmer8h"
+path="res://.godot/imported/Aura01_HDR.efkefc-3b01a65b8ff77cccc975b089cde39009.res"
+
+[deps]
+
+source_file="res://fx/00_Version16/Aura01_HDR.efkefc"
+dest_files=["res://.godot/imported/Aura01_HDR.efkefc-3b01a65b8ff77cccc975b089cde39009.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

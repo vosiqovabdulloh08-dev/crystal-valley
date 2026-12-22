@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://boo6vwgjaegdw"
+path="res://.godot/imported/mat_eff_hit_himatsu.efkmat-dcc2a09b1b231f848d67840d955b3ad1.res"
+
+[deps]
+
+source_file="res://fx/03_Hanmado01/Material/mat_eff_hit_himatsu.efkmat"
+dest_files=["res://.godot/imported/mat_eff_hit_himatsu.efkmat-dcc2a09b1b231f848d67840d955b3ad1.res"]
+
+[params]
+
+compress=true

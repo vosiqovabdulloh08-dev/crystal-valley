@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://y2qwenr20l1e"
+path="res://.godot/imported/Barrior03.efkefc-e17fd8f42872fc7cf15f96fd6443f074.res"
+
+[deps]
+
+source_file="res://fx/00_Version16/Barrior03.efkefc"
+dest_files=["res://.godot/imported/Barrior03.efkefc-e17fd8f42872fc7cf15f96fd6443f074.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://cbwbani2ydpyt"
+path="res://.godot/imported/hit_hanmado_0409.efkefc-c1c2c1daf196289f771a8542fb43e522.res"
+
+[deps]
+
+source_file="res://fx/03_Hanmado01/Effect/hit_hanmado_0409.efkefc"
+dest_files=["res://.godot/imported/hit_hanmado_0409.efkefc-c1c2c1daf196289f771a8542fb43e522.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

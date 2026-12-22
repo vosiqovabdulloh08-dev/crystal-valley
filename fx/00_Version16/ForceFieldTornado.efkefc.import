@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://b3jhmglyycgj5"
+path="res://.godot/imported/ForceFieldTornado.efkefc-57d4e808f09f4271b65e8fbc16546ec7.res"
+
+[deps]
+
+source_file="res://fx/00_Version16/ForceFieldTornado.efkefc"
+dest_files=["res://.godot/imported/ForceFieldTornado.efkefc-57d4e808f09f4271b65e8fbc16546ec7.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

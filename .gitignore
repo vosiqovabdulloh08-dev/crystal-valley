@@ -1,0 +1,5 @@
+# Godot makes these again
+/.godot/
+/Build/
+*.log
+.env
